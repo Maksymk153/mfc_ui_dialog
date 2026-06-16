@@ -1,0 +1,27 @@
+#pragma once
+#define IDD_PNG_DIALOG      101
+#define IDR_MAINFRAME       128
+#define IDC_HEADER_IMAGE    1001
+#define IDC_EDIT_NAME       1002
+#define IDC_EDIT_EMAIL      1003
+#define IDC_EDIT_PHONE      1004
+#define IDC_COMBO_COUNTRY   1005
+#define IDC_EDIT_ADDRESS    1006
+#define IDC_CHECK_NEWS      1007
+#define IDC_CHECK_NOTIFY    1008
+#define IDC_RADIO_MALE      1009
+#define IDC_RADIO_FEMALE    1010
+#define IDC_RADIO_OTHER     1011
+#define IDC_COMBO_LEVEL     1012
+#define IDC_BTN_SAVE        1013
+#define IDC_BTN_CLOSE       1014
+#define IDC_GROUP_PERSONAL  1015
+#define IDC_GROUP_PREFS     1016
+#define IDC_GROUP_GENDER    1017
+#define IDC_GROUP_ACCOUNT   1018
+#define IDC_LABEL_NAME      1019
+#define IDC_LABEL_EMAIL     1020
+#define IDC_LABEL_PHONE     1021
+#define IDC_LABEL_COUNTRY   1022
+#define IDC_LABEL_ADDRESS   1023
+#define IDC_LABEL_LEVEL     1024
